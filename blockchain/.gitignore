@@ -1,0 +1,14 @@
+node_modules
+.env
+coverage
+coverage.json
+typechain
+typechain-types
+
+# Hardhat
+cache
+artifacts
+
+# Local deployments (generated)
+deployments
+abi
